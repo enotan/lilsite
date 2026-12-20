@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>enosite</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js" defer></script>
+    <script src="messages.js" defer></script>
+    <script src="albums.js" defer></script>
+    <script src="albums-grid.js" defer></script>
+    <script src="media.js" defer></script>
+    <script src="media-grid.js" defer></script>
+    <script src="rices.js" defer></script>
+    <script src="art.js" defer></script>
+    <script src="ascii.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <a href="/" class="sec1">一</a>
+          <a href="#" class="sec2">二</a>
+          <a href="#" class="sec3">三</a>
+        </ul>
+        <p id="time">time</p>
+        <ul>
+          <li id="ping">PING --ms</li>
+          <li id="uptime">UP 00:00</li>
+          <li id="connection">NET --</li>
+          <li id="version"></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="term intro">
+        <h1>hi welcome to my site</h1>
+        <p>im uminekolover99 / enoseven nice to see you</p>
+      </div>
+      <div class="term window send-box">
+        <h3>Send me something!</h3>
+
+        <textarea id="message" placeholder="giv eme something"></textarea>
+
+        <button id="send-message">Send anonymously</button>
+      </div>
+
+      <div class="term window draw-box">
+        <h3>Draw me something!</h3>
+        <div class="drawing-tools">
+          <button id="clear-canvas">Clear</button>
+          <input type="range" id="brush-size" min="1" max="30" value="4" />
+          <input type="color" id="brush-color" value="#000000" />
+        </div>
+
+        <canvas id="canvas" width="500" height="350"></canvas>
+
+        <button id="send-drawing">Send anonymously</button>
+      </div>
+
+      <div class="term window feed-box">
+        <h3>Messages</h3>
+        <div id="feed"></div>
+      </div>
+
+      <div class="term" id="hik">
+        <img class="hikaruimg" src="assets/hikarudither.png" />
+      </div>
+
+      <div class="term" id="album-grid"></div>
+
+      <div class="term" id="media"></div>
+
+      <div class="term" id="rices">
+        <h3>some nice rices i think</h3>
+        <div id="rice-grid"></div>
+      </div>
+
+      <div class="term" id="art">
+        <h3>
+          art... all this is from 2023, back when i used to play roblox bleach
+          games which gave me motivation. good times!! sometime i plan to draw
+          again and i'll put them here. you can tell how into danganronpa i was
+          at hte time lol
+        </h3>
+        <div id="art-grid"></div>
+      </div>
+
+      <div class="term" id="beatrice">
+        <pre id="beatrice-ascii"></pre>
+      </div>
+
+      <div class="term" id="links">
+        <h3>
+          i also used to edit, here are some links. who knows maybe ill edit
+          again one day
+        </h3>
+        <ul>
+          <li><a href="https://www.tiktok.com/@enoseven7">tiktok</a></li>
+          <li><a href="https://www.instagram.com/enoseven7/">insta</a></li>
+          <li><a href="https://www.youtube.com/@enoseven">yt</a></li>
+        </ul>
+        <h3>other stuff</h3>
+        <ul>
+          <li><a href="https://www.last.fm/user/enoseven">lastfm</a></li>
+          <li><a href="https://steamcommunity.com/id/enoseven/">steam</a></li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>
